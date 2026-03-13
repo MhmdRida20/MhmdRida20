@@ -31,8 +31,8 @@ Municipality of Ghobeiry - Identified critical system bugs and managed data oper
 ## 🌟 Featured Projects
 
 Check out my pinned repositories for:
-- **Algorithm optimization** projects in C
-- **Full-stack web applications** with Flask and PostgreSQL
+- **Algorithm optimization** projects in C & Python
+- **Full-stack web applications** with Flask and MySQL -- ASP.NET MVC
 - **OOP-based desktop applications** in Java
 - **AI-powered games** using Python
 
