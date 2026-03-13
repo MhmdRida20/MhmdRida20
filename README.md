@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Mohamad Rida 👋
 
-<!--
-**MhmdRida20/MhmdRida20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at USAL & 42 Beirut, building efficient software solutions and optimizing algorithms.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+**Languages:** Python • Java • C • SQL • C#  
+**Frameworks:** Flask • .NET MVC • Swing  
+**Tools:** Git • Linux • Bash • Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Working On
+- 🔨 Optimizing sorting algorithms (achieved O(n log n) with <700 operations)
+- 🌐 Building REST APIs and full-stack web applications
+- 🎓 Completing 42 Beirut's intensive peer-learning curriculum
+- 💡 Solving algorithmic challenges and improving problem-solving skills
+
+## 💼 Experience
+Freelance Backend Developer | Built production REST APIs with Flask and PostgreSQL
+
+## 📫 Let's Connect
+**Email:** mohamadhassanrida@gmail.com  
+**LinkedIn:** [Mohammad Ali Rida](https://www.linkedin.com/in/mohammad-ali-rida)
+
+---
+*Currently seeking Summer 2026 software engineering internship opportunities*
