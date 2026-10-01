@@ -1,6 +1,6 @@
 # Hi, I'm Mohamad Rida 👋
 
-**Computer Science Student @ USAL & 42 Beirut | Backend Developer | Algorithm Enthusiast**
+**Software Developer at Secure Business Solutions & Student at 42 Beirut | Backend Developer | Algorithm Enthusiast**
 
 Building efficient software solutions with clean code and strong problem-solving skills.
 
@@ -8,19 +8,26 @@ Building efficient software solutions with clean code and strong problem-solving
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python • Java • C • SQL • C#  
-**Frameworks & Tools:** Flask • .NET MVC • Swing • Git • Linux • Bash  
-**Focus Areas:** Backend Development • RESTful APIs • Algorithm Optimization • OOP Design
+**Languages:**  C# • Python • Java • C • SQL   
+**Frameworks & Tools:** .NET MVC • Flask • Swing • Git • Linux • Bash  
+**Focus Areas:** Software Development • Backend Development • RESTful APIs • Algorithm Optimization • OOP Design
 
 ## 🚀 What I'm Currently Doing
 
-- 🎓 Completing **42 Beirut's** intensive peer-learning curriculum focusing on C, Python and Unix systems
+- 🎓 Completing **42 Beirut's** intensive peer-learning curriculum focusing on Python, C and Unix systems
 - 💼 Expanding expertise in enterprise frameworks (.NET MVC, ASP.NET Core or SpringBoot)
 - 🌐 Building production-ready REST APIs and full-stack web applications
 - ⚡ Optimizing algorithms and solving complex computational problems
-- 🔍 Seeking **Summer 2026 Software Engineering Internship** opportunities
 
 ## 💼 Experience
+
+**Software Developer – Secure Business Solutions, Beirut, Lebanon** 			May 2026 – Present
+Proposal-to-invoice platform — ASP.NET Core 8, EF Core, MySQL
+Built an ASP.NET Core proposal-to-invoice platform used across four branches, replacing a manual Excel workflow
+
+**Infrastructure inventory system — ASP.NET Core MVC, .NET 10, EF Core, SQL Server (in progress)**
+Building an internal web app to replace a shared Excel inventory of sites, racks, physical servers, hypervisors and VMs, with full CRUD across all five areas. 
+Adding a rack-elevation view that visualizes server placement and flags overlapping and out-of-range positions
 
 **Freelance Backend Developer** | Nov 2024 - Dec 2024  
 Built production-ready RESTful APIs using Python Flask and PostgreSQL
@@ -39,7 +46,7 @@ Check out my pinned repositories for:
 ## 📫 Let's Connect
 
 📧 **Email:** mohamadhassanrida@gmail.com  
-💼 **LinkedIn:** [mohammad-ali-rida](https://www.linkedin.com/in/mohammad-ali-rida)  
+💼 **LinkedIn:** [mohammad-ali-rida](https://www.linkedin.com/in/mohamadalirida)  
 🎯 **Status:** Open to **Summer 2026 Software Engineering Internships**
 
 ---
