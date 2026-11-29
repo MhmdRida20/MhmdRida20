@@ -1,54 +1,30 @@
-# Hi, I'm Mohamad Rida 👋
+# Mohamad Rida
 
-**Software Developer at Secure Business Solutions & Student at 42 Beirut | Backend Developer | Algorithm Enthusiast**
+Software developer in Beirut, building business web applications with C#, ASP.NET Core, Entity Framework Core and SQL Server. BSc in Computer Science (USAL, 2026) and student at **42 Beirut**.
 
-Building efficient software solutions with clean code and strong problem-solving skills.
+## What I work on
 
----
+- **Proposal-to-invoice platform** (ASP.NET Core 8, EF Core, MySQL): used across a company's four branches, replacing a manual Excel workflow. 31-table schema, stage-history audit trail, row-level authorization through EF Core global query filters, 449 xUnit tests.
+- **Infrastructure inventory system** (ASP.NET Core MVC, .NET 10, EF Core, SQL Server), in progress: replaces a shared Excel inventory of sites, racks, servers, hypervisors and VMs, with Windows Authentication and Active Directory group-based authorization.
 
-## 🛠️ Tech Stack
+Both are internal business systems, so their code isn't public.
 
-**Languages:**  C# • Python • Java • C • SQL   
-**Frameworks & Tools:** .NET MVC • Flask • Swing • Git • Linux • Bash  
-**Focus Areas:** Software Development • Backend Development • RESTful APIs • Algorithm Optimization • OOP Design
+## Public projects
 
-## 🚀 What I'm Currently Doing
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [UniConnect](https://github.com/MhmdRida20/UniConnect) | Final-year project delivered to USAL: web app with an Android client | C#, ASP.NET MVC 8, .NET MAUI, EF Core, SQL Server |
+| [Fly-in](https://github.com/MhmdRida20/42_work/tree/master/fly-in) | Drone-routing simulation with hand-written min-cost max-flow | Python |
+| [A-Maze-ing](https://github.com/MhmdRida20/mazing) | Maze generator and solver, packaged as a pip module | Python, Pydantic |
+| [push_swap](https://github.com/MhmdRida20/push_swap_42) | Adaptive stack sorting: under 700 operations for 100 numbers | C |
+| [Codexion](https://github.com/MhmdRida20/codexion) | Concurrency project with threads (in progress) | C |
+| [Pentago](https://github.com/MhmdRida20/pentagoGame) | Pentago board game with a computer opponent | Python, Pygame, NumPy |
 
-- 🎓 Completing **42 Beirut's** intensive peer-learning curriculum focusing on Python, C and Unix systems
-- 💼 Expanding expertise in enterprise frameworks (.NET MVC, ASP.NET Core or SpringBoot)
-- 🌐 Building production-ready REST APIs and full-stack web applications
-- ⚡ Optimizing algorithms and solving complex computational problems
+## Stack
 
-## 💼 Experience
+C# · ASP.NET Core · Entity Framework Core · SQL Server · MySQL · PostgreSQL · xUnit · Python · Flask · C · Git · Linux
 
-**Software Developer – Secure Business Solutions, Beirut, Lebanon** 			May 2026 – Present
-Proposal-to-invoice platform — ASP.NET Core 8, EF Core, MySQL
-Built an ASP.NET Core proposal-to-invoice platform used across four branches, replacing a manual Excel workflow
+## Contact
 
-**Infrastructure inventory system — ASP.NET Core MVC, .NET 10, EF Core, SQL Server (in progress)**
-Building an internal web app to replace a shared Excel inventory of sites, racks, physical servers, hypervisors and VMs, with full CRUD across all five areas. 
-Adding a rack-elevation view that visualizes server placement and flags overlapping and out-of-range positions
-
-**Freelance Backend Developer** | Nov 2024 - Dec 2024  
-Built production-ready RESTful APIs using Python Flask and PostgreSQL
-
-**Database Support Assistant** | Dec 2024 - Jan 2025  
-Municipality of Ghobeiry - Identified critical system bugs and managed data operations
-
-## 🌟 Featured Projects
-
-Check out my pinned repositories for:
-- **Algorithm optimization** projects in C & Python
-- **Full-stack web applications** with Flask and MySQL -- ASP.NET MVC
-- **OOP-based desktop applications** in Java
-- **AI-powered games** using Python
-
-## 📫 Let's Connect
-
-📧 **Email:** mohamadhassanrida@gmail.com  
-💼 **LinkedIn:** [mohammad-ali-rida](https://www.linkedin.com/in/mohamadalirida)  
-🎯 **Status:** Open to **Summer 2026 Software Engineering Internships**
-
----
-
-*Thanks for stopping by! Feel free to explore my repositories and reach out.*
+- LinkedIn: [linkedin.com/in/mohamadalirida](https://www.linkedin.com/in/mohamadalirida)
+- Email: mohamadhassanrida@gmail.com
